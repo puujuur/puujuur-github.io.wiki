@@ -1,5 +1,10 @@
-# Why *you* should use Markdown to write your next blog post
+The quick brown fox jumped over the lazy
+dog's back.
 
-[Markdown][1] is just so dang legible, it will make your *whole life* easier. **I promise.**
+### Header 3
 
-[1]: http://daringfireball.net/projects/markdown/basics
+> This is a blockquote.
+> 
+> This is the second paragraph in the blockquote.
+>
+> ## This is an H2 in a blockquote
